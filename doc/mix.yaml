@@ -99,7 +99,7 @@ layers:
   - '{'
   - '}'
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Gui+Alt+Z
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Gui+]
@@ -343,7 +343,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Ctl+Alt+Z
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Alt+RIGHT ARROW
