@@ -432,3 +432,5 @@ combos:
   k: '&bootloader'
 - p: [31, 55]
   k: BSPC
+- p: [13, 14]
+  k: ESCAPE
