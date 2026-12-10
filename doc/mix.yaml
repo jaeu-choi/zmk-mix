@@ -430,7 +430,5 @@ layers:
 combos:
 - p: [0, 11, 54, 53]
   k: '&bootloader'
-- p: [31, 55]
-  k: BSPC
 - p: [13, 14]
   k: ESCAPE
