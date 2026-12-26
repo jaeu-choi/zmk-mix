@@ -8,6 +8,7 @@
 
 
 #include <dt-bindings/led/led.h>
+#include <zephyr/dt-bindings/gpio/nordic-nrf-gpio.h>
 &pinctrl {
     spi3_default: spi3_default {
         group1 {
@@ -29,20 +30,24 @@
         , <&pro_micro 20 GPIO_ACTIVE_HIGH>
         , <&pro_micro 19 GPIO_ACTIVE_HIGH>
         , <&pro_micro 18 GPIO_ACTIVE_HIGH>
-        , <&pro_micro 15 GPIO_ACTIVE_HIGH>
+        /* P1.13 (pro_micro 15) looks weak on this unit: use high drive. Must name gpio1
+         * directly, the pro_micro gpio-map masks off the nRF drive flags. */
+        , <&gpio1 13 (GPIO_ACTIVE_HIGH | NRF_GPIO_DRIVE_H0H1)>
         , <&pro_micro 14 GPIO_ACTIVE_HIGH>
         ;
 };
 
+/* No trackpad on the left half, and the default SPI1 pins (P1.13, P1.11, P0.10)
+ * are matrix pins here. */
 &pro_micro_spi {
-    status = "okay";
+    status = "disabled";
     cs-gpios = <&gpio0 24 GPIO_ACTIVE_LOW>;
 
     glidepoint: glidepoint@0 {
         compatible = "cirque,pinnacle";
         reg = <0>;
         spi-max-frequency = <1000000>;
-        status = "okay";
+        status = "disabled";
         dr-gpios = <&gpio1 04 (GPIO_ACTIVE_HIGH)>;
 
         sensitivity = "2x";
