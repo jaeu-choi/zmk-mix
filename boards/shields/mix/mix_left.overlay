@@ -30,9 +30,11 @@
         , <&pro_micro 20 GPIO_ACTIVE_HIGH>
         , <&pro_micro 19 GPIO_ACTIVE_HIGH>
         , <&pro_micro 18 GPIO_ACTIVE_HIGH>
-        /* P1.13 (pro_micro 15) looks weak on this unit: use high drive. Must name gpio1
-         * directly, the pro_micro gpio-map masks off the nRF drive flags. */
-        , <&gpio1 13 (GPIO_ACTIVE_HIGH | NRF_GPIO_DRIVE_H0H1)>
+        /* Column 4 was P1.13 (pro_micro 15). That output is too weak on this unit and drops
+         * out on battery, so a jumper joins its hole to P1.00 (pro_micro 6) and P1.13 is left
+         * unconfigured. gpio1 is named directly because the pro_micro gpio-map masks off the
+         * nRF drive flags. Without the jumper, use pro_micro 15 here again. */
+        , <&gpio1 0 (GPIO_ACTIVE_HIGH | NRF_GPIO_DRIVE_H0H1)>
         , <&pro_micro 14 GPIO_ACTIVE_HIGH>
         ;
 };
