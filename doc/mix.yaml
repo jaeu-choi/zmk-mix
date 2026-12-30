@@ -60,7 +60,7 @@ layers:
   - F18
   - RIGHT ALT
   - {t: MUTE, h: Buleth}
-  - '&f20_down'
+  - F20
   layer 1:
   - F12
   - F1
