@@ -60,7 +60,7 @@ layers:
   - F18
   - RIGHT ALT
   - {t: MUTE, h: Buleth}
-  - F20
+  - {t: F19, h: F20}
   layer 1:
   - F12
   - F1
@@ -432,3 +432,5 @@ combos:
   k: '&bootloader'
 - p: [31, 55]
   k: BSPC
+- p: [0, 11]
+  k: '&f17_tap'
