@@ -79,7 +79,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Ctl+UP ARROW
-  - Alt+SPACE
+  - RIGHT SHIFT
   - '='
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
